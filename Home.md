@@ -10,3 +10,24 @@ First successful branch out from GameGym into a full game. Basically starting po
 
 This one has already a lot of core mechanics going and spider crabs but much more to go.  
 <br><br>
+
+# Branches
+Branches are setup similar to the ole days of Monarch1.0 based on game dev stages: 
+* gold(master)
+* beta
+* post-alpha
+* pre-alpha
+* alpha
+* demo
+* prototype(now first-playable)
+* design
+* concept
+
+
+
+
+
+
+
+
+<br><br>
