@@ -1,7 +1,7 @@
 ![](https://ak6.picdn.net/shutterstock/videos/6137396/thumb/3.jpg)
 # Welcome to the Proton Rush wiki!
 
-Proton Rush!
+Proton Rush! This is basically emulating the style of placing protoss cannons in the desert against a horde of insects or whatnot in a tower-defense type setting.
 <br><br>
 
 # News
