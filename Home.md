@@ -22,12 +22,4 @@ Branches are setup similar to the ole days of Monarch1.0 based on game dev stage
 * prototype(now first-playable)
 * design
 * concept
-
-
-
-
-
-
-
-
 <br><br>
