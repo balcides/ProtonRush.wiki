@@ -1,5 +1,5 @@
-![](https://i.pinimg.com/originals/15/06/20/150620f8a3256be0f99ed275e98d8d4c.jpg)
-# Welcome to the GameGym wiki!
+![](https://ak6.picdn.net/shutterstock/videos/6137396/thumb/3.jpg)
+# Welcome to the Proton Rush wiki!
 
 Proton Rush!
 <br><br>
