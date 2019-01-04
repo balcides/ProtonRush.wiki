@@ -2,4 +2,4 @@
 1. Create the project in Unity and save in the Monarch folder.  - All the project files will be automatically generated.
 1. In Unity, set the main project path for files to be auto-gen - /Users/monarch2.0/Games/Monarch
 1. In GitHub App on, create a new project.
-1. Select any working project (ProtonRush or similar)<br>1. Go to Menu > **Repository > Repository Settings...**<br>2. Click on Ignored Files at the top of the pop-up window<br>3. Select+Copy all the text contained.<br>4. Select your new project.<br>5. Paste text file in repository settings for that project
+1. Select any working project (ProtonRush or similar)<br>1. Go to Menu > **Repository > Repository Settings...**<br>2. Click on **Ignored Files** at the top of the pop-up window<br>3. Select+Copy all the text contained.<br>4. Select your new project.<br>5. Paste text file in repository settings for that project
